@@ -1,0 +1,12 @@
+.nav-link {
+    padding: 1rem 1.75rem;
+    border: 0;
+    color: #fff;
+    opacity: .75;
+    &.active {
+        opacity: 1;
+    }
+    &:hover:not(.active) {
+        opacity: .9;
+    }
+}
